@@ -84,7 +84,6 @@ The bootcamp ends with an **end-to-end, team or individual ML project**. The aim
 
 ### Project format
 
-- **Team size:** 2–4 learners (individual projects are also acceptable).
 - **Scope:** one clearly defined prediction or pattern-discovery task using a public dataset.
 - **Required models:** a simple baseline plus at least two meaningful model approaches. For a supervised project, compare at least one classical ML model with another model; a small neural network is encouraged if it is appropriate for the data.
 - **Required analysis:** data cleaning, exploratory analysis, correct train/validation/test methodology, suitable metrics, error analysis, and limitations.
@@ -147,7 +146,7 @@ Do not upload large raw datasets, credentials, private data, or huge model check
 
 ### Final deliverables and evaluation rubric
 
-Each team submits: (1) GitHub repository, (2) reproducible notebooks/code, (3) concise report (approximately 3–5 pages), and (4) a 5–8 minute presentation/demo. The report must explain the problem, data, methods, model comparison, metrics, error analysis, limitations, and next steps.
+Everyone submits: (1) GitHub repository, (2) reproducible notebooks/code, (3) concise report (approximately 3–5 pages), and (4) a 5–8 minute presentation/demo. The report must explain the problem, data, methods, model comparison, metrics, error analysis, limitations, and next steps.
 
 | Component | Weight | What is assessed |
 |---|---:|---|
