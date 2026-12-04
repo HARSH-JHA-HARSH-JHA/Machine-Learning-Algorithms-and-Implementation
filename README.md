@@ -123,45 +123,6 @@ Useful dataset sources: [UCI Machine Learning Repository](https://archive.ics.uc
 | **Week 3** | Improve the baseline; learn optimization and neural networks; run one controlled experiment with an MLP if suitable. |
 | **Week 4** | Final model comparison, test evaluation, error analysis, reproducibility checks, report, and presentation. |
 
-### GitHub submission structure
-
-Keep the repository organized and make it possible for another student to reproduce your work:
-
-```text
-capstone-project/
-├── README.md                 # Problem, dataset, results, how to run
-├── requirements.txt          # Python dependencies
-├── notebooks/
-│   ├── 01_eda.ipynb
-│   ├── 02_baseline.ipynb
-│   └── 03_model_comparison.ipynb
-├── src/                      # Reusable code, if applicable
-├── reports/
-│   ├── final_report.pdf      # Or final_report.md
-│   └── figures/
-└── .gitignore
-```
-
-Do not upload large raw datasets, credentials, private data, or huge model checkpoints. Include a download link/instructions and a small data-preparation script where possible. Ensure notebooks run from top to bottom in a fresh environment.
-
-### Final deliverables and evaluation rubric
-
-Everyone submits: (1) GitHub repository, (2) reproducible notebooks/code, (3) concise report (approximately 3–5 pages), and (4) a 5–8 minute presentation/demo. The report must explain the problem, data, methods, model comparison, metrics, error analysis, limitations, and next steps.
-
-| Component | Weight | What is assessed |
-|---|---:|---|
-| Problem framing and data understanding | 15% | Clear question, sound EDA, dataset understanding |
-| Preprocessing and experimental design | 20% | Correct splits, no leakage, justified transformations |
-| Modelling and comparison | 25% | Baseline, suitable models, justified choices and tuning |
-| Evaluation and error analysis | 20% | Appropriate metrics, failure analysis, honest interpretation |
-| Reproducibility and code quality | 10% | Clear structure, instructions, runnable code |
-| Communication | 10% | Clear report and presentation; limitations acknowledged |
-
-**What counts as a successful project:** a modest model with a correct experimental setup, meaningful comparison, and honest analysis. A high score obtained through leakage, repeated test-set tuning, or unexplained code is not a successful project.
-
-**Optional stretch goals:** deploy a simple demo (e.g. Streamlit), add model interpretability (e.g. permutation importance), compare transfer learning, or implement a small tabular Q-learning agent. These are optional; do not sacrifice the required evaluation and report to add them.
-
----
 
 ## Setup: Python and Jupyter
 
